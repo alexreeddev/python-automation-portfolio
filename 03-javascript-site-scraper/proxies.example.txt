@@ -1,0 +1,8 @@
+# One proxy per line, any of these formats:
+#   http://host:port
+#   http://user:password@host:port
+#   socks5://host:port
+#
+# The scraper rotates to the next proxy for every page it visits.
+http://user:pass@proxy1.example.com:8080
+http://user:pass@proxy2.example.com:8080
