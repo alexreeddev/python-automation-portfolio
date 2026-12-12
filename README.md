@@ -1,8 +1,9 @@
 # Python Automation & Scraping Portfolio
 
-Three small, complete projects that demonstrate how I build client work:
-web scraping (plain HTTP and JS-rendered targets), Telegram bots, and
-automation glue — all with the boring-but-important parts done properly
+Four small, complete projects that demonstrate how I build client work:
+web scraping (plain HTTP and JS-rendered targets), Telegram bots,
+automation glue, and front-end debugging — all with the
+boring-but-important parts done properly
 (retries, throttling, validation, READMEs, CLI).
 
 | # | Project | Demonstrates |
@@ -10,6 +11,7 @@ automation glue — all with the boring-but-important parts done properly
 | 1 | [Book Catalog Scraper](01-books-scraper) | requests + BeautifulSoup, retries/backoff, UA rotation, pagination, CSV/JSON export, encoding-defence |
 | 2 | [Crypto Price Alert Telegram Bot](02-price-alert-telegram-bot) | python-telegram-bot v21 async, SQLite persistence, background jobs, API integration, smoke tests |
 | 3 | [JavaScript-Site Scraper](03-javascript-site-scraper) | Playwright/Chromium, anti-bot hygiene, JS pagination, proxy rotation |
+| 4 | [Vue Loading-Hang Fix Demo](04-vue-loading-fix-demo) | Vue 3 SPA debugging: stuck-loader causes (fetch w/o timeout, lazy chunks, router guards), AbortController fix, live bug/fix comparison |
 
 ## Skills
 **Languages:** Python (primary), JavaScript/TypeScript, SQL
