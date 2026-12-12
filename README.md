@@ -26,4 +26,4 @@ boring-but-important parts done properly
 3. Working demo + sample output **before final payment**
 4. You get: runnable code, README, and a short handover note
 
-**Contact:** [your Telegram handle] · Payment: USDT / USDC (TRC-20)
+**Payment:** USDT / USDC (TRC-20), карта РФ, safe-deal on freelance platforms
