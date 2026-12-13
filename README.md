@@ -1,29 +1,27 @@
 # Python Automation & Scraping Portfolio
 
-Four small, complete projects that demonstrate how I build client work:
-web scraping (plain HTTP and JS-rendered targets), Telegram bots,
-automation glue, and front-end debugging — all with the
-boring-but-important parts done properly
-(retries, throttling, validation, READMEs, CLI).
+Четыре небольших законченных проекта, на которых видно, как я делаю заказы:
+парсинг (обычный HTTP и JS-рендеринг), телеграм-боты, автоматизация и отладка
+фронта — с учётом скучной, но важной части (ретраи, паузы, валидация, README, CLI).
 
-| # | Project | Demonstrates |
-|---|---------|--------------|
-| 1 | [Book Catalog Scraper](01-books-scraper) | requests + BeautifulSoup, retries/backoff, UA rotation, pagination, CSV/JSON export, encoding-defence |
-| 2 | [Crypto Price Alert Telegram Bot](02-price-alert-telegram-bot) | python-telegram-bot v21 async, SQLite persistence, background jobs, API integration, smoke tests |
-| 3 | [JavaScript-Site Scraper](03-javascript-site-scraper) | Playwright/Chromium, anti-bot hygiene, JS pagination, proxy rotation |
-| 4 | [Vue Loading-Hang Fix Demo](04-vue-loading-fix-demo) | Vue 3 SPA debugging: stuck-loader causes (fetch w/o timeout, lazy chunks, router guards), AbortController fix, live bug/fix comparison |
+| # | Проект | Что показывает |
+|---|--------|----------------|
+| 1 | [Book Catalog Scraper](01-books-scraper) | requests + BeautifulSoup, ретраи/бэкофф, ротация UA, пагинация, экспорт CSV/JSON |
+| 2 | [Crypto Price Alert Telegram Bot](02-price-alert-telegram-bot) | python-telegram-bot v21 async, SQLite, фоновые проверки, смоук-тест |
+| 3 | [JavaScript-Site Scraper](03-javascript-site-scraper) | Playwright/Chromium, антибот-гигиена, JS-пагинация, ротация прокси |
+| 4 | [Vue Loading-Hang Fix Demo](04-vue-loading-fix-demo) | дебаг Vue 3 SPA: причины вечного лоадера, AbortController, живое сравнение баг/фикс |
 
-## Skills
-**Languages:** Python (primary), JavaScript/TypeScript, SQL
-**Scraping stack:** requests, BeautifulSoup, Scrapy, Playwright, Selenium
-**Bots & automation:** python-telegram-bot, aiogram, discord.py, n8n, cron/systemd
-**Data:** pandas, CSV/JSON/Excel pipelines, SQLite/PostgreSQL
-**Ops:** Linux, Docker, git, proxy & session management
+## Стек
+Python (основной), JavaScript/TypeScript, SQL.
+Парсинг: requests, BeautifulSoup, Scrapy, Playwright, Selenium.
+Боты и автоматизация: python-telegram-bot, aiogram, discord.py, n8n, cron/systemd.
+Данные: pandas, CSV/JSON/Excel, SQLite/PostgreSQL.
+Админка: Linux, Docker, git, прокси и сессии.
 
-## How I work with clients
-1. Free scoping — you describe the target/behaviour, I confirm feasibility
-2. Fixed price agreed before any work starts
-3. Working demo + sample output **before final payment**
-4. You get: runnable code, README, and a short handover note
+## Как работаю с заказчиком
+1. Бесплатно оцениваю задачу — вы описываете цель, я говорю, реально ли и как
+2. Фикс-цена до старта работы
+3. Рабочее демо и пример вывода до финальной оплаты
+4. На выходе: запускаемый код, README и короткая шпаргалка
 
-**Payment:** USDT / USDC (TRC-20), карта РФ, safe-deal on freelance platforms
+**Оплата:** USDT / USDC (TRC-20), карта РФ, безопасная сделка на биржах фриланса

@@ -74,9 +74,8 @@ border-radius:6px;font-size:12px">{{ fixCode }}</pre>
 <script>
 const { createApp, ref } = Vue;
 
-// Мок-API, который ВЕЧНО не отвечает — как мёртвый/тормозящий бэкенд.
+// мок-апи, который никогда не отвечает (мёртвый бэкенд)
 const apiNeverResponds = () => new Promise(() => {});
-// Фолбэк: «кэш», который спасает UX, пока бэкенд лежит.
 const cachedCatalog = ["Товар А (из кэша)", "Товар Б (из кэша)", "Товар В (из кэша)"];
 
 createApp({
@@ -87,36 +86,33 @@ createApp({
     const bugCode = ref("");
     const fixCode = ref("");
 
-    // ---- БАГ: fetch без таймаута — экран загрузки висит вечно ----
+    // баг: fetch без таймаута
     const loadBuggy = () => {
       bugState.value = "loading";
       bugCode.value =
-`// ТАК НЕ НАДО: промис никогда не резолвится и не реджектится
-async function load() {
+`async function load() {
   showLoader();
-  const data = await apiNeverResponds();   // висит вечно
-  hideLoader();                            // не выполнится никогда
+  const data = await apiNeverResponds();  // висит вечно
+  hideLoader();                           // не выполнится
 }`;
       apiNeverResponds().then(() => {});
-      // hideLoader() не вызовется — лоадер крутится бессрочно
     };
 
-    // ---- ФИКС: AbortController + таймаут + error state + retry ----
+    // фикс: AbortController + таймаут + retry
     const loadFixed = () => {
       fixState.value = "loading";
       fixCode.value =
-`// ПРАВИЛЬНО: запрос с таймаутом и обработкой отказа
-async function load() {
+`async function load() {
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 3000); // таймаут 3с
+  const timer = setTimeout(() => ctrl.abort(), 3000);
   try {
     const data = await fetch("/api/catalog", { signal: ctrl.signal });
     return await data.json();
   } catch (e) {
-    return cachedCatalog;          // фолбэк: кэш вместо белого экрана
+    return cachedCatalog;  // фолбэк из кэша
   } finally {
     clearTimeout(timer);
-    hideLoader();                  // лоадер гарантированно погаснет
+    hideLoader();
   }
 }`;
       const ctrl = new AbortController();
